@@ -1,15 +1,18 @@
 
 <nav class="navbar">
-  <a class="brand" routerLink="/">Event Management</a>
+  <a class="brand" routerLink="/events">Eventline</a>
 
   <div class="nav-links">
     <ng-container *ngIf="authService.currentUser() as user; else guestLinks">
+      <a routerLink="/events">Discover events</a>
       <span class="welcome">Hello, {{ user.fullName }}</span>
       <a routerLink="/profile">My Profile</a>
+      <a *ngIf="user.role === 'Organizer'" routerLink="/my-events">My Events</a>
       <button type="button" (click)="onLogout()">Logout</button>
     </ng-container>
 
     <ng-template #guestLinks>
+      <a routerLink="/events">Discover events</a>
       <a routerLink="/login">Login</a>
       <a routerLink="/register">Register</a>
     </ng-template>

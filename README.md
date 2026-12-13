@@ -12,6 +12,8 @@ ng serve
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
+The public discovery screen is available at `/events`, and an event opens at `/events/:id`. Organizers can manage their own events at `/my-events` when the team API is running on port 3000.
+
 ## Code scaffolding
 
 Angular CLI includes powerful code scaffolding tools. To generate a new component, run:

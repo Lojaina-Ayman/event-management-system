@@ -4,15 +4,31 @@
   justify-content: space-between;
   align-items: center;
   gap: 15px;
-  padding: 16px 6%;
-  background: #1e293b;
+  padding: 14px max(4%, calc((100% - 920px) / 2));
+  background: #142238;
   color: white;
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   font-size: 20px;
   font-weight: 700;
   color: white;
+}
+
+.brand::before {
+  content: 'E';
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border-radius: 7px;
+  background: #dbe5ff;
+  color: #224dd8;
+  font-size: 14px;
+  font-weight: 800;
 }
 
 .nav-links {
@@ -25,6 +41,15 @@
 .navbar a {
   color: white;
   text-decoration: none;
+}
+
+.nav-links a[routerlink="/events"] {
+  padding: 7px 14px;
+  border-radius: 5px;
+  background: #f5d51b;
+  color: #142238;
+  font-size: 12px;
+  font-weight: 750;
 }
 
 .welcome {
